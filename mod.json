@@ -1,0 +1,9 @@
+{
+  "$schema": "../config-schema.json",
+  "name": "Skip Videos",
+  "description": "Skip videos for faster loading in D2R.",
+  "author": "admon84",
+  "version": "0.1",
+  "website": "https://github.com/admon84/d2rmm-skip-videos",
+  "config": []
+}
